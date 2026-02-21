@@ -1,0 +1,11 @@
+layer,delta,new_weight,mean_suitability,pct_change
+solar_resource,-0.10,0.25,0.7012,+2.60%
+solar_resource,+0.10,0.45,0.6657,-2.60%
+slope,-0.10,0.15,0.6946,+1.64%
+slope,+0.10,0.35,0.6723,-1.64%
+transmission_proximity,-0.10,0.10,0.6917,+1.21%
+transmission_proximity,+0.10,0.30,0.6752,-1.21%
+road_proximity,-0.10,0.00,0.6789,-0.67%
+road_proximity,+0.10,0.20,0.6880,+0.67%
+land_exclusion,-0.10,0.00,0.6508,-4.77%
+land_exclusion,+0.10,0.20,0.7161,+4.77%
